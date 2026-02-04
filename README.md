@@ -21,5 +21,5 @@ Ce projet a une vocation pédagogique et expérimentale.
 
 - **gRPC**
 - **Protocol Buffers**
-- **[Langage utilisé : Python / Java / Go / C++]**
-- **Streaming RPC / Unary RPC** (selon l’implémentation)
+- **Langage utilisé : Java**
+- **Unary RPC** 
