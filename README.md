@@ -17,7 +17,7 @@ Ce projet a une vocation pédagogique et expérimentale.
 - Les messages et services sont définis dans un fichier `.proto`.
 
 
-## 🧠 Technologies utilisées
+## Technologies utilisées
 
 - **gRPC**
 - **Protocol Buffers**
